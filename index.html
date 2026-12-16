@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Files for JetBrains IDEs</title>
+<meta name="description" content="Checks and navigation for AGENTS.md, CLAUDE.md, SKILL.md, GEMINI.md and MCP configuration in JetBrains IDEs.">
+<style>
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2328; background: #fff; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; }
+  p.lead { font-size: 1.15rem; color: #444c56; margin-top: 0; }
+  code { background: #f1f3f5; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  li { margin: 6px 0; }
+  a { color: #0b5fff; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #d8dee4; font-size: 0.9rem; color: #57606a; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #15181c; color: #e6e8eb; }
+    p.lead, footer { color: #a7afb8; }
+    code { background: #262b31; }
+    a { color: #7aa7ff; }
+    footer { border-color: #30363d; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Agent Files</h1>
+  <p class="lead">A plugin for JetBrains IDEs that checks AI-agent instruction files and keeps them in step with your project.</p>
+
+  <p>Agent instruction files go stale quietly. A folder is renamed, a script is dropped, and the agent keeps being
+  told to use things that no longer exist. Agent Files catches that in the editor, for <code>AGENTS.md</code>,
+  <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>SKILL.md</code>, Copilot instruction files, Cursor, Windsurf
+  and Junie rule files, and <code>.mcp.json</code>. Markdown preview keeps working exactly as before.</p>
+
+  <h2>Free</h2>
+  <ul>
+    <li>Highlights paths in agent files that no longer exist in the project.</li>
+    <li>Ctrl+click a path to open the file or folder.</li>
+    <li>Validates <code>SKILL.md</code> front matter against the Agent Skills specification.</li>
+    <li>Completion and validation for <code>.mcp.json</code> and <code>mcp.json</code>.</li>
+    <li>Warns when an instruction file has grown too large.</li>
+    <li>A tool window listing every agent file in the project.</li>
+  </ul>
+
+  <h2>Pro (30-day free trial)</h2>
+  <ul>
+    <li>Rename or move a file or folder and the paths in your agent files are updated with it.</li>
+    <li>Checks <code>npm run</code>, <code>pnpm run</code>, <code>yarn run</code>, <code>bun run</code>, <code>make</code>
+        and <code>just</code> commands quoted in agent files against the scripts, targets and recipes that exist.</li>
+    <li>Warns when <code>CLAUDE.md</code>, <code>GEMINI.md</code> or <code>copilot-instructions.md</code> has drifted
+        from <code>AGENTS.md</code>, with one-click fixes.</li>
+    <li>Token estimates and problem counts for every agent file, and an exportable report.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <p>In your IDE, open <b>Settings | Plugins | Marketplace</b> and search for <b>Agent Files</b>.</p>
+
+  <h2>Privacy</h2>
+  <p>The plugin works offline. It collects no data, sends no telemetry and makes no network requests.</p>
+
+  <h2>Support</h2>
+  <p>Email <a href="mailto:squarepieface@gmail.com">squarepieface@gmail.com</a>. Questions are answered within five business days.</p>
+
+  <footer>
+    <a href="eula.html">Licence agreement</a> · Agent Files is not affiliated with or endorsed by JetBrains or by the
+    makers of the agents whose files it reads.
+  </footer>
+</main>
+</body>
+</html>
